@@ -25,6 +25,13 @@ The bootcamp provides a comprehensive introduction to core and advanced Artifici
 - Mentorship from industry experts
 - Interactive workshops and discussion sessions with specialists
 
+## Contents
+
+| Unit | Topic | Projects |
+|------|-------|----------|
+| [Unit 1](Unit%201%20-%20EDA) | Exploratory Data Analysis | EDA Workbook (Customer Churn), Hotel Booking EDA project |
+| [Unit 2](Unit%202%20-%20ML) | Machine Learning | Customer Spending Prediction (Linear / Logistic / KNN) |
+
 ## Tech Stack
 
 Python · Machine Learning · Deep Learning · Computer Vision · NLP · MLOps
