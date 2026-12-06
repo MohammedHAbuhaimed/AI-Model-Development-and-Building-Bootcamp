@@ -29,6 +29,10 @@ The bootcamp provides a comprehensive introduction to core and advanced Artifici
 
 Python · Machine Learning · Deep Learning · Computer Vision · NLP · MLOps
 
+## Acknowledgements
+
+Special thanks to our instructor, **Maha Altalak**, and our teaching assistant, **Ibrahim Altowalah**, for their guidance, support, and dedication throughout the bootcamp.
+
 ---
 
 *Maintained by [Mohammed Abuhaimed](https://github.com/MohammedHAbuhaimed)*
