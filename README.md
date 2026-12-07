@@ -30,7 +30,7 @@ The bootcamp provides a comprehensive introduction to core and advanced Artifici
 | Unit | Topic | Projects |
 |------|-------|----------|
 | [Unit 1](Unit%201%20-%20EDA) | Exploratory Data Analysis | EDA Workbook (Customer Churn), Hotel Booking EDA project |
-| [Unit 2](Unit%202%20-%20ML) | Machine Learning | Customer Spending Prediction (Linear / Logistic / KNN), Supervised Learning Regression and Classification projects |
+| [Unit 2](Unit%202%20-%20ML) | Machine Learning | Customer Spending Prediction (Linear / Logistic / KNN), Supervised Learning Regression and Classification projects, Unsupervised Learning project |
 
 ## Tech Stack
 
